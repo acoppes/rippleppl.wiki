@@ -31,9 +31,13 @@ Aparecen en los lanes, las waves lo empujan hacia la direccion que va el wave (l
 
 **Bomb:** Explota, big stun al player. 
 
+## Drop Hazards
+
+Caen desde arriba y hacen efecto en esa lane, la interaccion con el player es esquivarlo.
+
+**Lightning:** Toda una lane, stun a los players que esten en el lane.
 
 
-**Lightning:** 
 
 
 
