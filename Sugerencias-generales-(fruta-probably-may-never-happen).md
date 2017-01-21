@@ -23,6 +23,18 @@ _Extra:_ En caso de que el wave crezca desde el middle lane, en vez de ser aleat
 
 **Shield:** Ningun efecto en la wave, otorga un escudo al player contra el proximo stun.
 
-## Hazards
+**Move Free:** Permite al player cambiar de lanes mientras carga una wave.
 
-**Bomb:** Aparece en el centro de una lane, los waves lo empujan hacia una direccion 
+## Push Hazards
+
+Aparecen en los lanes, las waves lo empujan hacia la direccion que va el wave (le cambian la direccion), al llegar a la base o player se activan aplicandole un efecto negativo.
+
+**Bomb:** Explota, big stun al player. 
+
+
+
+**Lightning:** 
+
+
+
+ 
