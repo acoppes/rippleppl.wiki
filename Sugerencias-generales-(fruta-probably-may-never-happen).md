@@ -17,4 +17,9 @@ Hello World
 **Size:** Cuando la wave impacta contra el powerup, incrementa el tamaño de la wave a 2 lanes (de los extremos al medio o del medio a un extremo aleatorio) e incrementa el poder de la wave por un valor fijo que otorga el powerup, enlenteciendo el wave y permitiendo mas tiempo al oponente de eliminarlo. Abarcando mas lanes y enlenteciendose funcionaria ademas defensivamente como un escudo desplazable para que el jugador cargue waves protegido desde atras.
 _Extra:_ En caso de que el wave crezca desde el middle lane, en vez de ser aleatoria la segunda lane, crece al lane en donde este parado el player lanzador, fomentando que el player se mueva entre lanes (cancelando waves a medio cargar) y se prepare para el momento de agarrar el powerup.
  
-**Blend:** 
+**Blend:** Reduce al minimo el efecto visual del wave, mezclandolo con el fondo (counter difficulty).
+
+**Invisibility:** Desaparece el player, sneaky waves. (traeria dificultad para los dos players?)
+
+**Shield:** Ningun efecto en la wave, otorga un escudo al player contra el proximo stun.
+
