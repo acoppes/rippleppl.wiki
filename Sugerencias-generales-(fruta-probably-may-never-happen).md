@@ -1,6 +1,6 @@
 Hello World
 
-## **Power ups:**
+## Power ups
 
 **Switch:** Cuando una wave impacta contra el powerup, cambia de lane (hacia arriba o hacia abajo _aleatoriamente_, si esta en uno de los bordes es hacia el que tiene lane.
 
@@ -23,3 +23,6 @@ _Extra:_ En caso de que el wave crezca desde el middle lane, en vez de ser aleat
 
 **Shield:** Ningun efecto en la wave, otorga un escudo al player contra el proximo stun.
 
+## Hazards
+
+**Bomb:** Aparece en el centro de una lane, los waves lo empujan hacia una direccion 
