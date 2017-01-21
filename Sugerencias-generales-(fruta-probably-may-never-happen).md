@@ -42,7 +42,7 @@ Caen desde arriba y hacen efecto en esa lane, la interaccion con el player es es
 ## Background Characters (Decoration)
 
 -Los Village People  
--Personas con carteles neon que tengan partes de letras Disco famosas (quiza cambiadas un poco para ser mas belicosas). Some of them: "Boogy Wonderland" "FREAK OUT!" "Stay _ing_ Alive" "Funk him/her up!!".  
+-Personas con carteles neon que tengan partes de letras Disco famosas (quiza cambiadas un poco para ser mas belicosas). Some of them: "Boogy Wonderland" "FREAK OUT!" "Stay _ing_ Alive" "Funk him/her up!!" "Burn baby burn!" "Disco inferno" "MORE MORE MORE" "(I)You will survive!".  
 -John Travolta, saturday night fever (enlaparrillanopuedefaltar)  
 -C3p0 o R2D2 (palo al infame Kinekt Star Wars Galactic Dance Off)     
 -Disco Stu (Simpsons)  
@@ -59,7 +59,10 @@ Caen desde arriba y hacen efecto en esa lane, la interaccion con el player es es
 -Kenshin Himura, Battousai el Destajador,  "Asesino maestro del arte de desenvainar" durante la era Meji, del estilo de pelea Hitsen Mitsorugui Ryu.  
 -Garnet o Amethyst o Pearl  
 -Los Bee Gees  
--El oso de los Ice Climbers 
+-El oso de los Ice Climbers with his cool sunglasses  
+-Master Hand (Smash) bailando con los dedos  
+-Bill Nye the Science Guy as in Dancing With the stars (http://i.huffpost.com/gen/1356849/images/o-BILL-NYE-facebook.jpg)  
+-
  
 
 
