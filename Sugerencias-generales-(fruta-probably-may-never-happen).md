@@ -33,7 +33,7 @@ Aparecen en los lanes, las waves lo empujan hacia la direccion que va el wave (l
 
 ## Drop Hazards
 
-Caen desde arriba y hacen efecto en esa lane, la interaccion con el player es esquivarlo.
+Caen desde arriba y hacen efecto en esa lane, la interaccion con el player es esquivarlo (no estar en el lane).
 
 **Lightning:** Toda una lane, stun a los players que esten en el lane.
 
