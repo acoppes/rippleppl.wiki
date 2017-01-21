@@ -39,6 +39,28 @@ Caen desde arriba y hacen efecto en esa lane, la interaccion con el player es es
 
 
 
+## Background Characters (Decoration)
+
+-Los Village People  
+-Personas con carteles neon que tengan partes de letras Disco famosas (quiza cambiadas un poco para ser mas belicosas). Some of them: "Boogy Wonderland" "FREAK OUT!" "Stay _ing_ Alive" "Funk him/her up!!".  
+-John Travolta, saturday night fever (enlaparrillanopuedefaltar)  
+-C3p0 o R2D2 (palo al infame Kinekt Star Wars Galactic Dance Off)     
+-Disco Stu (Simpsons)  
+-El alien del juego sobre bailarle al patova espacial (otro de la Jam) 
+-Donal Trump con su boquita de trump (yuuuuge)  
+-Los esqueletos de David Pumpkins y/o David Pumpkins (SNL sketch https://i.ytimg.com/vi/rS00xWnqwvI/maxresdefault.jpg)  
+-Starlord bailoteando  
+-Dimitri dance meme (https://www.youtube.com/watch?v=0mtctl8ba4g)  
+-Some kobolds, as one of beholders natural slaves  
+-Mindflayer, tentaculeando  
+-Left shark (to beat a dead horse http://tinyurl.com/zq7nvjr)  
+-Mike Haggar de la Final Fight (como un comeback a lo del Beat em Up)  
+-Rasputin ("Ra ra Rasputin, lover of the russian queen")  
+-Kenshin Himura, Battousai el Destajador,  "Asesino maestro del arte de desenvainar" durante la era Meji, del estilo de pelea Hitsen Mitsorugui Ryu.  
+-Garnet o Amethyst o Pearl  
+-Los Bee Gees  
+-El oso de los Ice Climbers 
+ 
 
 
  
