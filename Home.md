@@ -1,11 +1,16 @@
 Juego de dos jugadores local. Estos deberán competir para destruir la base del oponente lanzando ondas que se mueven a través de varios caminos.
 
 **Controles:**
+
 **Up:** Mueve el personaje del jugador una lane hacia arriba
+
 **Down:** Mueve el personaje del jugador una lane hacia abajo
+
 **Wave Cast:** Botón, necesita mantenerse presionado para poder largar un ataque.
 
+
 **Mecánicas:**
+
 **Wave Cast:** al mantener el botón presionado, comienza a cargarse una barra sobre el jugador, está tiene X instancias que determina el poder del ataque lanzado.
 
 Si el jugador se mueve, cancela todo lo que haya cargado, si recibe un golpe cancela la carga y sufre un stun que depende del largo de la wave que haya recibido.
