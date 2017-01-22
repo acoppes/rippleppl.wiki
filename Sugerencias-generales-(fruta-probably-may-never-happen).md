@@ -66,7 +66,7 @@ Caen desde arriba y hacen efecto en esa lane, la interaccion con el player es es
 * Un pad del DDR con patas y manos bailando (fuck everything)  
 * Mr Game and Watch with his amazing animations  
 * The original Beholder drawing (brace yourself, its ugly: http://tinyurl.com/zkzsawp)  
-* Sportacus o Robbie Rotten o la otra peltuda pelo rosado de Lazy Town (embrace the MEMEs)  
+* Sportacus o Robbie Rotten o la otra pelotuda pelo rosado de Lazy Town (embrace the MEMEs)  
 * The reversal Thriller: un zombie bailando como Michael Jackson (moonwalking) NOT WORTH, ANIMATED, maybe just a zombie.  
 * Slenderman moviendo los hombros bien al fondo de todo, creepingly trying to join the fun  
 * A cute black cat (Franco, put Freiya on the game <3 )  
