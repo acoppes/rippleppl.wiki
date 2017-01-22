@@ -74,7 +74,9 @@ Caen desde arriba y hacen efecto en esa lane, la interaccion con el player es es
 * Clipo preguntando molestamente "It seems like you are trying to dance, would you like to see some tutorials?" http://mundogeek.net/wp-content/clipo.jpg  
 * La estatua de David Vaporwave  
 * The Mask, in Cuban Pete outfit http://comicsalliance.com/files/2012/11/mask24.jpg  
-* La "Rubia Tetona" de la trivia de Ironhide PRE-APPROVED!!  
+* La "Rubia Tetona" de la trivia de Ironhide - PRE-APPROVED!!  
+* Guile sosteniendo una Sonic Boot - MUST!  
+
 
  
 
